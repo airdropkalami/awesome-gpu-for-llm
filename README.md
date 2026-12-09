@@ -332,6 +332,7 @@ This resource draws from:
 |----------|-------------|
 | [awesome-gpu-for-ai](https://github.com/airdropkalami/awesome-gpu-for-ai) | General AI GPU guide — covers training, SD, and broader AI workloads |
 | [bestgpuforllm.com](https://bestgpuforllm.com) | Full website with interactive tools and detailed articles |
+| [quantized.uk](https://quantized.uk/tools/vram-calc/) | Free browser VRAM & speed calculator for local LLMs (exact GGUF bytes, hybrid KV, MoE offload; calibrated on llama.cpp) |
 | [bestgpuforai.com](https://bestgpuforai.com) | General AI GPU resource |
 
 ---
